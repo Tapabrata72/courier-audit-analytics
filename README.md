@@ -1,3 +1,18 @@
+<div align="center">
+  <img src="docs/assets/courier-audit-banner.svg" alt="Animated Courier Billing Audit Analytics banner" width="100%" />
+
+  <br />
+
+  [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+  [![Tests](https://img.shields.io/badge/tests-10%20passed-22c55e)](tests/test_core.py)
+  [![Analytics](https://img.shields.io/badge/analytics-Power%20BI%20%7C%20Tableau-f59e0b)](docs/powerbi_tableau_guide.md)
+  ![Status](https://img.shields.io/badge/status-portfolio%20project-64748b)
+
+  **An end-to-end analytics system that audits courier invoices, identifies billing anomalies, and prioritizes recoverable revenue for finance and operations teams.**
+</div>
+
+---
+
 # Courier Billing Audit Analytics
 
 ## What This Project Is
