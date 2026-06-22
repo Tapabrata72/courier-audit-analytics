@@ -1,0 +1,4 @@
+courier,total_orders,overcharged_orders,overcharge_rate_pct,zone_misclassifications,weight_inflations,total_overcharge_inr,avg_anomaly_score,risk_grade
+BlueDart,148,18,12.2,18,29,1130.86,13.6,B - Medium Risk
+Delhivery,185,17,9.2,17,35,662.72,10.4,B - Medium Risk
+Ekart,167,16,9.6,16,25,545.85,11.0,B - Medium Risk

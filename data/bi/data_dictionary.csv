@@ -1,0 +1,7 @@
+table_name,column_name,business_definition
+fact_courier_audit,charge_diff_inr,Invoiced charge minus expected charge
+fact_courier_audit,fraud_type,"Clean, weight inflation, zone upgrade, or both"
+fact_courier_audit,recovery_priority,Priority band derived from anomaly score
+dim_courier,risk_grade,Courier-level grade based on overcharge rate
+dim_city,total_recoverable_inr,City-level recoverable leakage
+dispute_queue,anomaly_score,0-100 statistical anomaly score for prioritization

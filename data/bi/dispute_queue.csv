@@ -1,0 +1,51 @@
+order_id,courier,customer_city,date,correct_zone,invoiced_zone,expected_charge_inr,invoiced_charge_inr,charge_diff_inr,fraud_type,recovery_priority,anomaly_score
+ORD-10442,Delhivery,Coimbatore,2024-01-11,D,E,1078.6,1330.2,251.6,Zone upgrade,Critical,100.0
+ORD-10480,BlueDart,Nagpur,2024-03-03,C,D,914.2,1160.8,246.6,Zone upgrade,Critical,100.0
+ORD-10240,BlueDart,Hyderabad,2024-06-12,C,D,623.8,791.2,167.4,Zone upgrade,Critical,100.0
+ORD-10043,BlueDart,Vadodara,2024-02-26,B,C,754.84,920.36,165.52,Weight + zone,Critical,100.0
+ORD-10313,BlueDart,Coimbatore,2024-02-09,D,E,437.84,547.3,109.46,Weight + zone,Critical,100.0
+ORD-10289,Ekart,Jaipur,2024-05-29,D,E,408.0,510.0,102.0,Zone upgrade,Critical,100.0
+ORD-10229,Delhivery,Bengaluru,2024-03-27,D,E,309.0,383.0,74.0,Zone upgrade,Critical,100.0
+ORD-10078,Ekart,Pune,2024-02-22,A,B,368.2,429.0,60.8,Zone upgrade,Critical,100.0
+ORD-10413,BlueDart,Mumbai,2024-06-22,A,B,264.3,318.16,53.86,Weight + zone,Critical,95.3
+ORD-10205,BlueDart,Bhopal,2024-03-05,C,D,185.12,232.88,47.76,Weight + zone,Critical,89.7
+ORD-10135,Ekart,Coimbatore,2024-04-10,D,E,185.76,232.2,46.44,Weight + zone,Critical,88.5
+ORD-10115,Ekart,Indore,2024-02-19,C,D,173.14,217.44,44.3,Weight + zone,Critical,86.5
+ORD-10424,Ekart,Bengaluru,2024-06-19,D,E,169.92,212.4,42.48,Weight + zone,High,84.8
+ORD-10284,BlueDart,Coimbatore,2024-06-17,D,E,152.8,191.0,38.2,Zone upgrade,High,80.9
+ORD-10403,BlueDart,Jaipur,2024-04-21,D,E,150.56,188.2,37.64,Weight + zone,High,80.4
+ORD-10132,BlueDart,Coimbatore,2024-02-26,D,E,140.7,175.88,35.18,Zone upgrade,High,78.1
+ORD-10178,Delhivery,Jaipur,2024-01-17,D,E,137.4,171.8,34.4,Weight + zone,High,77.4
+ORD-10015,Ekart,Jaipur,2024-06-14,D,E,134.4,168.0,33.6,Zone upgrade,High,76.6
+ORD-10388,BlueDart,Indore,2024-03-31,C,D,129.68,162.32,32.64,Weight + zone,High,75.8
+ORD-10129,Delhivery,Indore,2024-06-27,C,D,118.4,150.92,32.52,Weight + zone,High,75.6
+ORD-10091,BlueDart,Nagpur,2024-02-26,C,D,125.28,156.72,31.44,Weight + zone,High,74.6
+ORD-10423,BlueDart,Hyderabad,2024-02-14,C,D,125.28,156.72,31.44,Weight + zone,High,74.6
+ORD-10124,BlueDart,Bhopal,2024-03-14,C,D,122.2,152.8,30.6,Weight + zone,High,73.9
+ORD-10037,Ekart,Bengaluru,2024-02-02,D,E,116.16,145.2,29.04,Weight + zone,High,72.4
+ORD-10267,Delhivery,Vadodara,2024-02-09,B,C,121.04,148.8,27.76,Weight + zone,High,71.3
+ORD-10194,BlueDart,Bhopal,2024-06-25,C,D,106.8,133.2,26.4,Weight + zone,High,70.0
+ORD-10263,Ekart,Bengaluru,2024-06-28,D,E,105.6,132.0,26.4,Zone upgrade,High,70.0
+ORD-10071,Ekart,Coimbatore,2024-01-19,D,E,101.76,127.2,25.44,Zone upgrade,High,69.1
+ORD-10386,Ekart,Coimbatore,2024-06-10,D,E,101.76,127.2,25.44,Zone upgrade,High,69.1
+ORD-10431,Ekart,Nagpur,2024-05-02,C,D,100.56,125.76,25.2,Zone upgrade,High,68.9
+ORD-10299,Delhivery,Vadodara,2024-02-01,B,C,110.03,135.04,25.01,Zone upgrade,High,68.7
+ORD-10041,Ekart,Bhopal,2024-01-31,C,D,99.19,124.03,24.84,Zone upgrade,High,68.6
+ORD-10009,Delhivery,Coimbatore,2024-04-27,D,E,90.18,113.69,23.51,Zone upgrade,High,67.3
+ORD-10272,BlueDart,Jaipur,2024-04-26,D,E,91.2,114.0,22.8,Weight + zone,High,66.7
+ORD-10370,Delhivery,Surat,2024-05-15,A,B,129.04,151.76,22.72,Weight + zone,High,66.6
+ORD-10053,Delhivery,Hyderabad,2024-03-12,C,D,84.8,107.24,22.44,Zone upgrade,High,66.4
+ORD-10183,Delhivery,Bhopal,2024-05-30,C,D,84.4,106.72,22.32,Weight + zone,High,66.2
+ORD-10488,Delhivery,Coimbatore,2024-03-04,D,E,77.08,97.56,20.48,Zone upgrade,High,64.6
+ORD-10485,Delhivery,Vadodara,2024-05-02,B,C,91.6,112.0,20.4,Zone upgrade,High,64.5
+ORD-10264,BlueDart,Indore,2024-01-12,C,D,84.36,104.64,20.28,Weight + zone,High,64.4
+ORD-10334,BlueDart,Hyderabad,2024-02-07,C,D,83.92,104.08,20.16,Weight + zone,High,64.3
+ORD-10375,Delhivery,Hyderabad,2024-02-26,C,D,76.4,96.32,19.92,Weight + zone,High,64.0
+ORD-10222,Delhivery,Vadodara,2024-03-23,B,C,88.72,108.4,19.68,Weight + zone,High,63.8
+ORD-10293,Delhivery,Indore,2024-04-15,C,D,72.4,91.12,18.72,Weight + zone,High,62.9
+ORD-10271,Ekart,Vadodara,2024-01-16,B,C,80.52,99.19,18.67,Zone upgrade,High,62.9
+ORD-10223,Ekart,Ahmedabad,2024-02-29,B,C,69.0,84.6,15.6,Zone upgrade,High,60.1
+ORD-10131,Delhivery,Surat,2024-05-17,A,B,74.72,89.68,14.96,Weight + zone,Medium,59.5
+ORD-10307,BlueDart,Mumbai,2024-06-28,A,B,62.4,75.88,13.48,Zone upgrade,Medium,58.1
+ORD-10189,Ekart,Surat,2024-06-28,A,B,56.2,69.0,12.8,Zone upgrade,Medium,57.5
+ORD-10458,Ekart,Pune,2024-01-13,A,B,56.2,69.0,12.8,Zone upgrade,Medium,57.5

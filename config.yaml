@@ -1,0 +1,36 @@
+couriers:
+  - name: BlueDart
+    zones:
+      A: {base_weight: 0.5, base_rate: 45, additional_rate_per_500g: 15}
+      B: {base_weight: 0.5, base_rate: 55, additional_rate_per_500g: 18}
+      C: {base_weight: 0.5, base_rate: 65, additional_rate_per_500g: 22}
+      D: {base_weight: 0.5, base_rate: 80, additional_rate_per_500g: 28}
+      E: {base_weight: 0.5, base_rate: 100, additional_rate_per_500g: 35}
+  - name: Delhivery
+    zones:
+      A: {base_weight: 0.5, base_rate: 40, additional_rate_per_500g: 14}
+      B: {base_weight: 0.5, base_rate: 50, additional_rate_per_500g: 16}
+      C: {base_weight: 0.5, base_rate: 60, additional_rate_per_500g: 20}
+      D: {base_weight: 0.5, base_rate: 75, additional_rate_per_500g: 26}
+      E: {base_weight: 0.5, base_rate: 95, additional_rate_per_500g: 32}
+  - name: Ekart
+    zones:
+      A: {base_weight: 0.5, base_rate: 38, additional_rate_per_500g: 13}
+      B: {base_weight: 0.5, base_rate: 48, additional_rate_per_500g: 15}
+      C: {base_weight: 0.5, base_rate: 58, additional_rate_per_500g: 19}
+      D: {base_weight: 0.5, base_rate: 72, additional_rate_per_500g: 24}
+      E: {base_weight: 0.5, base_rate: 90, additional_rate_per_500g: 30}
+
+zone_distance_slabs:
+  A: {min_km: 0,   max_km: 250}
+  B: {min_km: 250, max_km: 500}
+  C: {min_km: 500, max_km: 750}
+  D: {min_km: 750, max_km: 1000}
+  E: {min_km: 1000, max_km: 99999}
+
+volumetric_divisor: 5000
+
+discrepancy_thresholds:
+  weight_tolerance_kg: 0.05
+  charge_tolerance_inr: 10
+  anomaly_z_score: 2.5

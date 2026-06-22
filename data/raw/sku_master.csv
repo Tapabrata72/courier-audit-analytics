@@ -1,0 +1,11 @@
+sku,product_name,weight_kg,length_cm,breadth_cm,height_cm,unit_price_inr
+SHOE-001,Running Shoes,0.8,30,20,12,1029.38
+SHIRT-002,Cotton Shirt,0.3,35,25,5,964.13
+LAPTOP-003,Laptop 15in,2.5,38,28,8,2335.55
+BOOK-004,Textbook,0.6,22,17,4,678.71
+WATCH-005,Smart Watch,0.4,18,15,10,1653.87
+JEANS-006,Denim Jeans,0.7,30,22,6,1821.28
+PHONE-007,Smartphone,0.4,16,9,8,605.32
+BOTTLE-008,Water Bottle,0.5,25,8,28,1298.76
+HEADPH-009,Headphones,0.35,22,18,10,1519.84
+JACKET-010,Winter Jacket,1.2,55,40,15,1418.41

@@ -1,0 +1,6 @@
+metric,value,description
+total_orders,500.0,Orders audited through the reconciliation pipeline
+overcharged_orders,51.0,Orders with billable charge difference above tolerance
+overcharge_rate_pct,10.2,Share of audited orders that should be disputed
+total_recoverable_inr,2339.43,Total amount recoverable from courier invoices
+annualized_recovery_at_10k_orders_month,561463.2,Projected annual recovery if the same leakage rate scales
